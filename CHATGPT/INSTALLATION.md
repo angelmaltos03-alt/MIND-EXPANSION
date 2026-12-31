@@ -1,64 +1,58 @@
-# Install MIND//EXPANSION 2.0 in ChatGPT
+# Install MIND//EXPANSION 2.0 in ChatGPT Go
 
-This guide configures a ChatGPT Project to use the framework. The GitHub repository remains the canonical source of files.
+This is the lean setup for ChatGPT Go. The GitHub repository remains the canonical source; ChatGPT does not sync it automatically.
 
-## What to add
+## Minimum setup — only 2 files
 
-Minimum setup:
-1. Project instructions: copy the contents of [INSTRUCTIONS.md](INSTRUCTIONS.md) into the Project's instruction field.
-2. Project knowledge: upload [PROJECT-PACK.md](PROJECT-PACK.md).
-3. Optional detailed references: upload the files listed below as needed.
+1. **Project instructions:** copy all of [GO-INSTRUCTIONS.md](GO-INSTRUCTIONS.md) into the Project instructions field.
+2. **Project knowledge:** upload [PROJECT-PACK.md](PROJECT-PACK.md).
 
-Recommended detailed files:
-- `ENGINE/COMMANDS.md`
-- `ENGINE/ROUTER.md`
-- `SKILLS/INDEX.md`
-- `LENSES/README.md`
-- `AGENTS/README.md`
-- `LAB/README.md`
-- `VALIDATION/PROTOCOL.md`
-- `CORE/PROTOCOL.md`
-- `CORE/SAFETY.md`
-- `MODES/common.md` and any other modes you use frequently.
+Start with only these two items. The Project Pack contains the command interface and concise module summaries. Add detailed module files only when a specific workflow needs them.
 
-The self-contained `PROJECT-PACK.md` already contains the core command syntax and concise summaries of the available modules. You can start with that single knowledge file.
+## Install on iPhone
 
-## Setup steps
+1. Open ChatGPT and go to **Projects** (from the sidebar or Explore area).
+2. Tap **+** to create a Project.
+3. Name it **MIND//EXPANSION**.
+4. Open the Project, tap its **•••** menu, then **Project settings**.
+5. Paste the complete contents of `GO-INSTRUCTIONS.md` into **Instructions** and save.
+6. In the Project's sources/files area, add `PROJECT-PACK.md`.
+7. Open a new chat inside the Project and run the checks below.
 
-1. Open ChatGPT and create a new **Project** from the sidebar.
-2. Name it **MIND//EXPANSION**.
-3. Open the Project's settings or instructions area.
-4. Copy the full contents of `CHATGPT/INSTRUCTIONS.md` into the Project instructions.
-5. Add `CHATGPT/PROJECT-PACK.md` to the Project's files/knowledge.
-6. Optionally add the detailed module files listed above.
-7. Start a new conversation inside the Project and type `/mx help`.
+If the iPhone app does not show the file/source control, open the same Project on chatgpt.com and add the file there.
 
-Interface labels can vary by app version. If you do not see a Project file or instruction control, open the Project menu and its settings.
+## First checks
 
-## First test
-
-Try these commands in the Project:
+Run one at a time:
 - `/mx help`
+- `/mx status`
 - `/mx skill pattern-breaker`
 - `/mx lens systems-thinking`
-- `/mx validate [a claim]`
 
 Expected behavior:
-- The assistant recognizes the command.
-- It runs only the module you explicitly requested.
-- It may recommend another module when genuinely useful.
-- It asks before executing any recommended module.
+- It recognizes the commands as conversational instructions, not terminal commands.
+- It runs only the module explicitly requested.
+- It may recommend one additional module, but asks before running it.
+- It uses concise output by default and expands when requested.
 
-## Keep it updated
+## Go-friendly operating rules
 
-When the GitHub project changes, upload the updated Project Pack and any changed detailed modules to the ChatGPT Project. ChatGPT does not automatically sync GitHub repository changes into Project knowledge.
+- Keep only the two core files in the Project initially.
+- Add a detailed module file only if you need its full procedure; do not upload the whole repository.
+- Invoke one module at a time unless you explicitly request a combination.
+- Use `threshold` or `light` for quick exploration; use `common`, `strong`, or `heroic` when you deliberately want more depth.
+- The current ChatGPT Projects help page lists a limit of 25 files per Project for Go and Plus, with up to 10 files uploaded at once. The two-file setup stays comfortably below that limit.
+
+## Updating
+
+When the GitHub repository changes, replace the Project Pack or add the updated detailed file manually. GitHub changes do not automatically update Project knowledge.
 
 ## Troubleshooting
 
-**It does not recognize a command:** check that the Project instructions were saved and begin the command with `/mx`.
+**Commands are not recognized:** confirm the Project instructions were saved and start commands with `/mx`.
 
-**It recommends and runs a module without permission:** remind it: "Manual architecture: recommendation is not permission. Do not execute unrequested modules."
+**A module runs without permission:** say, "Manual architecture: recommendation is not permission. Do not execute unrequested modules."
 
-**It claims to have saved a Vault entry but no file exists:** ask it to provide a draft only. A successful repository or file write is required before claiming persistence.
+**A detailed procedure is missing:** upload that module's Markdown file from GitHub. Until then, the assistant must use only the summary in Project Pack and say so.
 
-**A module's full procedure is missing:** upload its detailed Markdown file from the GitHub repository.
+**Vault says an entry was saved:** require a successful real file write; otherwise it is only a draft.
