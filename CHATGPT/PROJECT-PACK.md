@@ -34,7 +34,7 @@ HIGH does not mean every message needs analysis. Answer the immediate request fi
 - /mx exit — stop framework behavior.
 
 ### Modules
-- /mx skill [id] — one skill.
+- /mx skill [id] — one skill, including /mx skill divergent-expansion for structured divergent creativity.
 - /mx combine [id] + [id] — explicitly selected skills, in order.
 - /mx skill list — list skill IDs.
 - /mx recommend — recommendations only; no execution.
@@ -113,7 +113,7 @@ Invoke with /mx skill [id].
 | associative-thinking | Find structural parallels and state where analogies fail. |
 | perspective-shifting | Re-examine through role, scale, time, discipline or polarity. |
 | deep-exploration | Follow bounded branches and prune weak ones. |
-| reality-anchor | Label claims, inspect evidence and identify falsifiability. |
+| reality-anchor | Label claims, inspect evidence and identify falsifiability. |\n| divergent-expansion | Generate unconventional ideas, recombine promising branches and return to evidence with a test. |
 | insight-extraction | Remove duplicates and extract useful discoveries. |
 | devils-advocate | Construct the strongest fair objection. |
 | systems-mapping | Map components, dependencies, feedback and leverage points. |
