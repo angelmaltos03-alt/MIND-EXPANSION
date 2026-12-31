@@ -14,7 +14,7 @@ MIND//EXPANSION helps investigate questions by loosening familiar frames, explor
 
 ## Start here
 
-Add [CHATGPT/INSTRUCTIONS.md](CHATGPT/INSTRUCTIONS.md) to a ChatGPT Project's instructions. Add relevant module files as Project knowledge. GitHub does not automatically load its files into ChatGPT conversations.
+Follow the [ChatGPT installation guide](CHATGPT/INSTALLATION.md). For the simplest setup, add [CHATGPT/INSTRUCTIONS.md](CHATGPT/INSTRUCTIONS.md) as Project instructions and upload the self-contained [CHATGPT/PROJECT-PACK.md](CHATGPT/PROJECT-PACK.md) as Project knowledge. GitHub does not automatically load its files into ChatGPT conversations.
 
 Commands:
 - `/mx help` — command reference.
