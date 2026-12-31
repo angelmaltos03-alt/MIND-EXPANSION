@@ -1,49 +1,62 @@
-# MIND//EXPANSION
+# MIND//EXPANSION 2.0
 
-**A conversational exploration protocol — ChatGPT Edition**
+**A modular reasoning and exploration framework for ChatGPT**
 
-MIND//EXPANSION is a structured method for temporarily loosening habitual reasoning, following unexpected conceptual associations, and returning with useful, reality-checked insights.
+MIND//EXPANSION helps investigate questions by loosening familiar frames, exploring meaningful connections, and returning with evidence-aware insights.
 
-It is designed to run inside a conversational AI interface. It does not require a cloud agent, terminal, external runtime, or autonomous background process.
+## Configuration
 
-## Quick start
+- **Architecture: MANUAL** — the user explicitly invokes skills, lenses, agents and labs.
+- **Autonomy: PROACTIVE** — the assistant may notice opportunities and recommend a module, but must not execute it until the user accepts.
+- **Ambition: ADVANCED** — modular, composable, documented and testable.
 
-In a ChatGPT conversation, use one of these commands:
+**Core rule:** proactive recommendation is not permission to execute.
 
-- `/shrooms threshold [topic]` — brief pattern interruption.
-- `/shrooms light [topic]` — short associative exploration.
-- `/shrooms [topic]` or `/shrooms common [topic]` — complete three-phase session.
-- `/shrooms strong [topic]` — challenge assumptions and cross disciplines.
-- `/shrooms heroic [topic]` — extended, multi-branch exploration.
+## Start here
 
-If no topic is supplied, use the current conversation's central question as the seed. If the context is unclear, ask one concise question.
+Add [CHATGPT/INSTRUCTIONS.md](CHATGPT/INSTRUCTIONS.md) to a ChatGPT Project's instructions. Add relevant module files as Project knowledge. GitHub does not automatically load its files into ChatGPT conversations.
 
-## The three phases
+Commands:
+- `/mx help` — command reference.
+- `/mx [topic]` — complete exploration.
+- `/mx skill [id]` — run one skill.
+- `/mx combine [id] + [id]` — run selected skills in order.
+- `/mx lens [id]` — apply a perspective.
+- `/mx agent [id]` — use a reasoning role.
+- `/mx council [id] + [id]` — compare roles.
+- `/mx lab [id]` — run a thought experiment.
+- `/mx validate` — critically review a claim.
+- `/mx recommend` — recommend modules without executing.
+- `/mx synthesize` — integrate current findings.
+- `/mx vault draft` — prepare an archive entry.
 
-1. **First Bardo — Letting Go:** identify habitual patterns, assumptions, unfinished thoughts and the question worth exploring.
-2. **Second Bardo — Going Out:** choose a concrete seed and follow surprising associations across disciplines.
-3. **Third Bardo — Coming Home:** return to the original question, distinguish evidence from speculation, and extract what is useful.
+Full reference: [ENGINE/COMMANDS.md](ENGINE/COMMANDS.md).
 
-## Repository map
+## Architecture
 
-- `CORE/` — principles, cognition model, protocol and safety.
-- `MODES/` — five exploration intensities.
-- `SKILLS/` — reusable reasoning capabilities.
-- `MIXTURE/` — prompts, motifs and cross-disciplinary seeds.
-- `ALMANAC/` — a growing conceptual atlas.
-- `VAULT/` — session records and discoveries.
-- `CHATGPT/` — instructions and templates for use in ChatGPT.
+- `CORE/` — purpose, cognition, protocol and safety.
+- `ENGINE/` — command parser, router, module contract and lifecycle.
+- `SKILLS/` — reusable reasoning procedures.
+- `LENSES/` — analytical perspectives.
+- `AGENTS/` — simulated reasoning roles, not independent models.
+- `LAB/` — bounded thought experiments.
+- `VALIDATION/` — critical review and epistemic calibration.
+- `MODES/` — exploration depth.
+- `MIXTURE/` — association seeds.
+- `ALMANAC/` — conceptual atlas.
+- `VAULT/` — durable discoveries.
+- `CHATGPT/` — runtime instructions and session template.
 
-## Important implementation note
+## Runtime limitations
 
-This repository is a portable specification and prompt framework. A GitHub repository cannot change ChatGPT's model weights or silently install instructions into every conversation. To use it, provide `CHATGPT/INSTRUCTIONS.md` as project instructions or paste its contents into the conversation. Memory can retain a short preference, but it is not a substitute for the full files.
+This repository is a portable specification, not software installed inside the model. ChatGPT cannot silently read every GitHub file on each turn. For consistent use, configure a ChatGPT Project with the instructions and relevant files. A future custom integration could load modules dynamically.
 
-## Attribution and scope
+## Safety and epistemic integrity
 
-This is an independently authored adaptation informed by the general three-phase exploration concept discussed in the SHROOMS project. It is not presented as an exact or complete copy of that repository. No original repository files or third-party almanac entries are reproduced here.
+MIND//EXPANSION changes the reasoning workflow, not the assistant's safety, privacy or accuracy obligations. It does not simulate intoxication or altered states. Hypotheses and analogies must never be presented as established facts.
 
-MIND//EXPANSION focuses on cognition, creativity, conceptual exploration and evidence-aware reflection. It is not a substance-use guide and does not attempt to induce altered states.
+## Attribution and license
 
-## License
+This is an independently authored adaptation informed by the general three-phase exploration concept discussed in the SHROOMS project. It is not a literal or complete copy of that repository; no original files or third-party almanac entries are reproduced here.
 
-Unless a file says otherwise, original project material is released under the MIT License. See [LICENSE](LICENSE).
+Original project materials are MIT licensed unless otherwise noted. See [LICENSE](LICENSE).
