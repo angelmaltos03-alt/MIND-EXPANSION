@@ -79,7 +79,7 @@ MIND//EXPANSION can be used as a **divergent-thinking catalyst**. The aim is to 
 
 This is a metaphor for a structured creative exercise, not a claim that an AI experiences intoxication, altered consciousness or psychedelic effects. No substance or drug use is involved or required.
 
-### The Divergent Expansion sequence
+### Official module: DIVERGENT EXPANSION\n\nInvoke the full procedure with `/mx skill divergent-expansion`. The detailed skill is [SKILLS/divergent-expansion.md](SKILLS/divergent-expansion.md). It expands beyond habitual frames, develops the strongest ideas and returns to evidence and a test.\n\n### The Divergent Expansion sequence
 
 1. **Loosen the frame:** identify assumptions, conventions and constraints that may be unnecessarily limiting. Keep real-world safety and non-negotiable constraints visible.
 2. **Generate widely:** produce multiple distinct directions, including unusual, counterintuitive and cross-disciplinary possibilities.
@@ -136,7 +136,7 @@ Orchestrator: \`/mx orchestrator I need to compare two options\`
 
 Full exploration: \`/mx mode strong\`, then state the topic.
 
-Creative expansion: use one of the copy-ready prompts above. This is a natural-language protocol, not a separate slash command unless one is added in a future release.
+Creative expansion: `/mx skill divergent-expansion` or use one of the copy-ready prompts above.
 
 ## Main capabilities
 
