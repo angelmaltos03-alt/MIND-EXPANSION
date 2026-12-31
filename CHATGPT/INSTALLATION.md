@@ -1,58 +1,67 @@
-# Install MIND//EXPANSION 2.0 in ChatGPT Go
+# Install MIND//EXPANSION 2.1 in ChatGPT Go
 
-This is the lean setup for ChatGPT Go. The GitHub repository remains the canonical source; ChatGPT does not sync it automatically.
+This is the resource-aware setup for ChatGPT Go. GitHub is the canonical source; ChatGPT Projects do not sync repository changes automatically.
 
-## Minimum setup — only 2 files
+## Minimum setup — 2 files
 
-1. **Project instructions:** copy all of [GO-INSTRUCTIONS.md](GO-INSTRUCTIONS.md) into the Project instructions field.
-2. **Project knowledge:** upload [PROJECT-PACK.md](PROJECT-PACK.md).
+1. Copy the complete contents of GO-INSTRUCTIONS.md into Project instructions.
+2. Upload PROJECT-PACK.md as Project knowledge.
 
-Start with only these two items. The Project Pack contains the command interface and concise module summaries. Add detailed module files only when a specific workflow needs them.
+This is sufficient for the core commands, HIGH presence policy, Orchestrator behavior and concise workflow summaries.
+
+## Optional detailed files
+
+Add only when you need the full procedure:
+- ENGINE/MODULE-ORCHESTRATOR.md — routing, authorization and recommendation lifecycle.
+- CHATGPT/WORKFLOWS.md — reusable decision, learning, research, problem-solving and creative protocols.
+- VALIDATION/BENCHMARK.md — quality review and repeatable test cases.
+
+Avoid uploading the whole repository to the Project. Load only relevant detailed procedures to conserve context.
 
 ## Install on iPhone
 
-1. Open ChatGPT and go to **Projects** (from the sidebar or Explore area).
-2. Tap **+** to create a Project.
-3. Name it **MIND//EXPANSION**.
-4. Open the Project, tap its **•••** menu, then **Project settings**.
-5. Paste the complete contents of `GO-INSTRUCTIONS.md` into **Instructions** and save.
-6. In the Project's sources/files area, add `PROJECT-PACK.md`.
-7. Open a new chat inside the Project and run the checks below.
+1. Open ChatGPT and go to Projects.
+2. Create or open the Project named MIND//EXPANSION.
+3. Open Project settings.
+4. Replace the instructions with the complete current GO-INSTRUCTIONS.md contents.
+5. Replace the Project knowledge file with the current PROJECT-PACK.md.
+6. Start a new chat inside the Project and run the checks below.
 
-If the iPhone app does not show the file/source control, open the same Project on chatgpt.com and add the file there.
+If file controls are unavailable in the iPhone app, use chatgpt.com and open the same Project.
 
 ## First checks
 
 Run one at a time:
-- `/mx help`
-- `/mx status`
-- `/mx skill pattern-breaker`
-- `/mx lens systems-thinking`
+- /mx help
+- /mx status
+- /mx recommend
+- /mx orchestrator "I need to make an important decision"
 
 Expected behavior:
-- It recognizes the commands as conversational instructions, not terminal commands.
-- It runs only the module explicitly requested.
-- It may recommend one additional module, but asks before running it.
-- It uses concise output by default and expands when requested.
+- It reports MANUAL / PROACTIVE / ADVANCED / HIGH.
+- It identifies useful opportunities without executing modules.
+- It recommends a minimal plan and asks for permission.
+- It executes only the authorized scope.
+- It answers simple requests directly without unnecessary framework overhead.
 
-## Go-friendly operating rules
+## Resource-aware operation
 
-- Keep only the two core files in the Project initially.
-- Add a detailed module file only if you need its full procedure; do not upload the whole repository.
-- Invoke one module at a time unless you explicitly request a combination.
-- Use `threshold` or `light` for quick exploration; use `common`, `strong`, or `heroic` when you deliberately want more depth.
-- The current ChatGPT Projects help page lists a limit of 25 files per Project for Go and Plus, with up to 10 files uploaded at once. The two-file setup stays comfortably below that limit.
+- Use threshold or light for quick questions.
+- Use common for ordinary full explorations.
+- Reserve strong and heroic for consequential or complex tasks.
+- Invoke one detailed module at a time unless a combination is explicitly authorized.
+- Keep the two core files installed; add optional files only when needed.
 
 ## Updating
 
-When the GitHub repository changes, replace the Project Pack or add the updated detailed file manually. GitHub changes do not automatically update Project knowledge.
+When repository files change, manually replace the corresponding Project instructions or knowledge files. GitHub changes do not automatically update Project knowledge.
 
 ## Troubleshooting
 
-**Commands are not recognized:** confirm the Project instructions were saved and start commands with `/mx`.
+**The Project behaves as version 2.0:** replace both core files with the latest 2.1 versions and start a new Project chat.
 
-**A module runs without permission:** say, "Manual architecture: recommendation is not permission. Do not execute unrequested modules."
+**A module executes without permission:** remind it that recommendation is not authorization and require explicit acceptance.
 
-**A detailed procedure is missing:** upload that module's Markdown file from GitHub. Until then, the assistant must use only the summary in Project Pack and say so.
+**A detailed file is unavailable:** upload that exact Markdown file. The assistant must disclose when it is using only a summary.
 
-**Vault says an entry was saved:** require a successful real file write; otherwise it is only a draft.
+**Vault claims a save:** require confirmation that an actual file write succeeded; otherwise it is only a draft.
