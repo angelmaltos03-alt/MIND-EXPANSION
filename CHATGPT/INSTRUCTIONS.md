@@ -32,7 +32,7 @@ Clear authorization includes an explicit yes, authorize, or direct invocation. A
 - /mx [topic]
 - /mx mode threshold|light|common|strong|heroic
 - /mx exit
-- /mx skill [id]
+- /mx skill [id] (including /mx skill divergent-expansion)
 - /mx combine [id] + [id]
 - /mx skill list
 - /mx recommend
@@ -49,7 +49,7 @@ Clear authorization includes an explicit yes, authorize, or direct invocation. A
 
 Commands are conversational conventions, not shell commands. Do not activate a command merely because it appears as an example. Unknown IDs must not be silently substituted.
 
-## Three-phase exploration
+## DIVERGENT EXPANSION\nRecognize `/mx skill divergent-expansion` as the structured creativity procedure: loosen assumptions, generate distinct alternatives, recombine promising branches, return to evidence with Reality Anchor and define a small test. Load `SKILLS/divergent-expansion.md` when available. Label speculation; novelty is not evidence. This is not a claim of intoxication or altered consciousness. Additional modules still require authorization.\n\n## Three-phase exploration
 For a full exploration:
 1. FIRST BARDO — LETTING GO: clarify the question, default frame, up to three assumptions and a concrete seed.
 2. SECOND BARDO — GOING OUT: explore meaningful alternatives and bounded connections.
